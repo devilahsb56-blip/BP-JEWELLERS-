@@ -1,0 +1,16 @@
+cd path/to/your/bp-jewellers
+# Initialize git repo
+git init
+
+# Add all files
+git add .
+
+# Commit files
+git commit -m "Initial commit"
+
+# Add remote origin (replace with your GitHub repo URL)
+git remote add origin https://github.com/your-username/bp-jewellers.git
+
+# Push to GitHub (main branch)
+git branch -M main
+git push -u origin main
